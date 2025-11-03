@@ -1,0 +1,16 @@
+# Ignorar arquivos do Python
+*.pyc
+__pycache__/
+
+# Ignorar o ambiente virtual
+venv/
+.venv/
+
+# Ignorar arquivos de banco de dados (SQLite)
+*.db
+ecommerce.db
+
+# Elastic Beanstalk Files
+.elasticbeanstalk/*
+!.elasticbeanstalk/*.cfg.yml
+!.elasticbeanstalk/*.global.yml
